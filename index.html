@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arshiya Builders - Jasa Renovasi Rumah & Atap Bocor Jakarta Utara</title>
+    
+    <!-- SEO META TAGS -->
+    <meta name="description" content="Jasa renovasi rumah, perbaikan atap bocor, pasang kanopi, dan instalasi listrik profesional di Rorotan, Cilincing, Jakarta Utara. Survey Gratis & Bergaransi.">
+    <meta name="keywords" content="renovasi rumah jakarta utara, tukang atap bocor rorotan, pasang kanopi cilincing, jasa tukang bangunan jakarta, arshiya builders, perbaikan pipa, instalasi listrik">
+    <meta name="author" content="Arshiya Builders">
+    <meta name="robots" content="index, follow">
+
+    <!-- SOCIAL MEDIA TAGS -->
+    <meta property="og:title" content="Arshiya Builders - Jasa Renovasi & Konstruksi">
+    <meta property="og:description" content="Solusi atap bocor, kanopi, dan renovasi rumah di Jakarta Utara. Hubungi kami untuk survey gratis!">
+    <meta property="og:image" content="img/backround.jpg">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- KONFIGURASI WARNA TEMA -->
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: '#2563eb', // Warna Biru Sesuai Logo
+              }
+            }
+          }
+        }
+    </script>
+
+    <!-- FONTAWESOME (Untuk Ikon Baru) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in { animation: fadeIn 0.5s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        /* Custom wrapper class jika diperlukan di masa depan */
+        .card-icon-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 flex flex-col min-h-screen">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo Section -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="router.navigate('home')">
+                    <img src="img/logo.png" alt="Arshiya Logo" class="h-12 w-auto mr-3 object-contain">
+                    <span class="font-bold text-xl tracking-tight text-brand">Arshiya Builders</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" onclick="router.navigate('home')" class="text-stone-600 hover:text-brand px-3 py-2 rounded-md text-sm font-medium transition">Beranda</a>
+                    <a href="#" onclick="router.navigate('services')" class="text-stone-600 hover:text-brand px-3 py-2 rounded-md text-sm font-medium transition">Layanan</a>
+                    <a href="#" onclick="router.navigate('portfolio')" class="text-stone-600 hover:text-brand px-3 py-2 rounded-md text-sm font-medium transition">Portofolio</a>
+                    <a href="#" onclick="router.navigate('contact')" class="bg-stone-900 text-white hover:bg-brand px-4 py-2 rounded-md text-sm font-medium transition shadow-sm">Pesan Sekarang</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex md:hidden">
+                    <button type="button" onclick="mobileMenu.toggle()" class="text-stone-500 hover:text-stone-900 p-2">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" onclick="router.navigate('home'); mobileMenu.close()" class="block px-3 py-2 rounded-md text-base font-medium text-stone-700 hover:text-brand hover:bg-stone-50">Beranda</a>
+                <a href="#" onclick="router.navigate('services'); mobileMenu.close()" class="block px-3 py-2 rounded-md text-base font-medium text-stone-700 hover:text-brand hover:bg-stone-50">Layanan</a>
+                <a href="#" onclick="router.navigate('portfolio'); mobileMenu.close()" class="block px-3 py-2 rounded-md text-base font-medium text-stone-700 hover:text-brand hover:bg-stone-50">Portofolio</a>
+                <a href="#" onclick="router.navigate('contact'); mobileMenu.close()" class="block px-3 py-2 rounded-md text-base font-medium text-brand font-bold hover:bg-stone-50">Hubungi Kami</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main id="app-container" class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+        <!-- Dynamic Content Injected Here -->
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-white mt-auto">
+        <div class="max-w-6xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="img/logo.png" alt="Arshiya Logo" class="h-8 w-auto mr-2 bg-white rounded p-0.5">
+                        <span class="font-bold text-lg text-brand">Arshiya Builders</span>
+                    </div>
+                    <p class="text-stone-400 text-sm">Solusi terpercaya untuk renovasi, perbaikan atap, dan konstruksi rumah Anda di Jabodetabek.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-brand">Kontak Cepat</h3>
+                    <ul class="space-y-2 text-stone-300 text-sm">
+                        <li class="flex items-start"><i data-lucide="phone" class="w-4 h-4 mr-2 mt-1 flex-shrink-0"></i> <span>+62 823-2198-7910 (WA)</span></li>
+                        <li class="flex items-start"><i data-lucide="mail" class="w-4 h-4 mr-2 mt-1 flex-shrink-0"></i> <span class="break-all">arsyakifahrobi@gmail.com</span></li>
+                        <li class="flex items-start"><i data-lucide="map-pin" class="w-4 h-4 mr-2 mt-1 flex-shrink-0"></i> <span>Jl. Malaka Jaya Utama A No.41, Rorotan, Cilincing, Jakarta Utara</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-brand">Jam Operasional</h3>
+                    <ul class="space-y-2 text-stone-300 text-sm">
+                        <li>Senin - Jumat: 08:00 - 17:00</li>
+                        <li>Sabtu: 08:00 - 14:00</li>
+                        <li>Minggu: Libur (Panggilan Darurat Tersedia)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-stone-800 mt-8 pt-8 text-center text-stone-500 text-sm">
+                &copy; 2025 Arshiya Builders Grup. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- EXTERNAL SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.min.js"></script>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // --- CONSTANTS ---
+        const LOGO_URL = "img/logo.png"; 
+
+        // --- UTILS ---
+        const initIcons = () => {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            } else {
+                console.warn('Lucide icons library not loaded yet.');
+            }
+        };
+
+        // --- DATA STORE ---
+        const services = [
+            { 
+                id: 'canopy', 
+                title: 'Pemasangan Kanopi', 
+                desc: 'Bahan Alderon, Spandek, Polycarbonate. Rangka baja ringan anti karat dan tahan cuaca ekstrem.', 
+                icon: 'umbrella', 
+                image: 'img/kanopi1.png' 
+            },
+            { 
+                id: 'electric', 
+                title: 'Instalasi Listrik', 
+                desc: 'Perbaikan korsleting, tambah daya, instalasi titik lampu baru, dan peremajaan kabel rumah tua.', 
+                icon: 'zap', 
+                image: 'img/listrik1.png'
+            },
+            { 
+                id: 'renovation', 
+                title: 'Renovasi Rumah', 
+                desc: 'Pengecatan dinding, pemasangan keramik/granit, partisi gypsum, hingga renovasi total.', 
+                icon: 'home', 
+                image: 'img/renovasi1.png'
+            },
+            { 
+                id: 'plumbing', 
+                title: 'Perbaikan Pipa', 
+                desc: 'Deteksi kebocoran pipa, saluran air mampet, instalasi toren air, dan pemasangan water heater.', 
+                icon: 'droplets', 
+                image: 'img/pipa.png'
+            },
+            { 
+                id: 'roof', 
+                title: 'Perbaikan Atap', 
+                desc: 'Ganti genteng pecah, atasi bocor, pemasangan aluminium foil, dan waterproofing dak beton.', 
+                icon: 'hammer', 
+                price: 'Survey Gratis',
+                image: 'img/atap2.png'
+            },
+            { 
+                id: 'ceiling', 
+                title: 'Plafond Gypsum', 
+                desc: 'Pemasangan plafon gypsum, PVC, drop ceiling dengan desain modern dan rapi.', 
+                icon: 'layers', 
+                image: 'img/kanopi1.png'
+            }
+        ];
+
+        const testimonials = [
+            { name: 'Budi Santoso', loc: 'Jakarta Selatan', text: 'Atap bocor saat hujan deras langsung beres dalam 2 jam. Tukangnya sopan dan kerjaan rapi.', role: 'Homeowner' },
+            { name: 'Siti Aminah', loc: 'Depok', text: 'Pemasangan kanopi alderon sangat memuaskan. Harganya transparan dari awal, tidak ada biaya kaget.', role: 'Ibu Rumah Tangga' },
+            { name: 'Rahmat Hidayat', loc: 'Bekasi', text: 'Renovasi kamar mandi berjalan lancar. Estimasi waktu 1 minggu, selesai tepat waktu. Mantap!', role: 'Wiraswasta' }
+        ];
+
+        const portfolio = [
+            { title: 'Kanopi Minimalis', category: 'Exterior', img: 'img/kanopi2.png' },
+            { title: 'Renovasi Interior', category: 'Interior', img: 'img/listrik2.png' },
+            { title: 'Perbaikan Atap', category: 'Repair', img: 'img/atap3.png' },
+            { title: 'Pengerjaan Detail', category: 'Construction', img: 'img/renovasi3.png' },
+            { title: 'Hasil Finishing', category: 'Finishing', img: 'img/renovasi4.png' },
+            { title: 'Proyek Perumahan', category: 'Project', img: 'img/renovasi5.png' }
+        ];
+
+        // --- APP LOGIC ---
+        const app = {
+            renderHome: function(container) {
+                const heroHtml = `
+                    <div class="relative bg-stone-900 rounded-2xl overflow-hidden mb-12 text-white">
+                        <div class="absolute inset-0">
+                            <img src="img/backround.jpg" alt="Hero Background" class="w-full h-full object-cover opacity-40">
+                        </div>
+                        <div class="relative z-10 px-8 py-16 md:py-24 max-w-3xl">
+                            <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Bangun & Renovasi Rumah Tanpa Pusing</h1>
+                            <p class="text-lg md:text-xl text-stone-200 mb-8">Arshiya Builders Grup hadir untuk membantu Anda dengan jasa renovasi, instalasi listrik, perbaikan pipa, dan pemasangan kanopi dengan hasil terbaik.</p>
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <button onclick="router.navigate('contact')" class="bg-brand hover:bg-brand/90 text-white px-8 py-3 rounded-lg font-semibold transition text-center">Panggil Tukang Sekarang</button>
+                                <button onclick="router.navigate('services')" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded-lg font-semibold transition text-center">Lihat Layanan</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                const featuresHtml = `
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100 text-center">
+                            <!-- FEATURE 1: Menggunakan FontAwesome -->
+                            <div class="w-16 h-16 bg-brand/10 text-brand rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fa-solid fa-clock text-3xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">Respon Cepat</h3>
+                            <p class="text-stone-600 text-sm">Tim kami siap datang untuk survei atau perbaikan darurat sesegera mungkin.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100 text-center">
+                            <!-- FEATURE 2: Menggunakan FontAwesome -->
+                            <div class="w-16 h-16 bg-brand/10 text-brand rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fa-solid fa-shield-halved text-3xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">Bergaransi</h3>
+                            <p class="text-stone-600 text-sm">Setiap pekerjaan kami dilengkapi garansi pemeliharaan untuk ketenangan Anda.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100 text-center">
+                            <!-- FEATURE 3: Menggunakan FontAwesome -->
+                            <div class="w-16 h-16 bg-brand/10 text-brand rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fa-solid fa-wallet text-3xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2">Harga Transparan</h3>
+                            <p class="text-stone-600 text-sm">Rincian biaya jelas di awal (RAB). Tidak ada biaya tersembunyi.</p>
+                        </div>
+                    </div>
+                `;
+
+                // --- PROCESS SECTION (UPDATED with FontAwesome) ---
+                const processSteps = [
+                    { title: "Konsultasi Gratis", desc: "Diskusi awal melalui WhatsApp atau telepon untuk memahami kebutuhan Anda.", icon: "fa-solid fa-comments" },
+                    { title: "Survey Lokasi", desc: "Tim kami datang langsung ke lokasi untuk pengecekan dan pengukuran.", icon: "fa-solid fa-ruler-combined" },
+                    { title: "Estimasi Biaya", desc: "Perhitungan biaya transparan dan detail tanpa biaya tersembunyi.", icon: "fa-solid fa-file-invoice-dollar" },
+                    { title: "Penjadwalan", desc: "Penentuan jadwal pengerjaan sesuai kesepakatan bersama.", icon: "fa-solid fa-calendar-days" },
+                    { title: "Pengerjaan", desc: "Dikerjakan oleh tenaga profesional dengan pengawasan langsung.", icon: "fa-solid fa-hammer" },
+                    { title: "Finishing & Garansi", desc: "Pengecekan akhir dan pemberian garansi hasil pekerjaan.", icon: "fa-solid fa-medal" }
+                ];
+
+                const processHtml = `
+                    <div class="mb-16">
+                        <div class="text-center mb-10">
+                            <h2 class="text-2xl font-bold mb-3 text-stone-900">Proses Pengerjaan</h2>
+                            <p class="text-stone-600 max-w-2xl mx-auto">Kami bekerja dengan alur yang jelas dan profesional untuk memastikan hasil terbaik.</p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            ${processSteps.map((step, index) => `
+                                <div class="relative flex items-start p-6 bg-stone-50 rounded-xl border border-stone-100 hover:border-brand/30 transition group overflow-hidden">
+                                    <!-- Store/Brand Watermark -->
+                                    <div class="absolute -right-4 -bottom-4 opacity-10 group-hover:opacity-20 transition transform group-hover:scale-110 rotate-12">
+                                        <img src="${LOGO_URL}" alt="Watermark" class="w-32 h-32 object-contain grayscale">
+                                    </div>
+                                    
+                                    <div class="flex-shrink-0 mr-4 relative z-10">
+                                        <!-- Card Icon Wrapper menggunakan FontAwesome -->
+                                        <div class="card-icon-wrapper w-10 h-10 bg-white border border-brand/20 text-brand rounded-lg flex items-center justify-center shadow-sm group-hover:bg-brand group-hover:text-white transition">
+                                            <i class="${step.icon} text-lg"></i>
+                                        </div>
+                                        <div class="text-xs font-bold text-stone-300 mt-2 text-center">0${index + 1}</div>
+                                    </div>
+                                    <div class="relative z-10">
+                                        <h3 class="font-bold text-lg mb-2 text-stone-800 flex items-center">
+                                            ${step.title}
+                                            <i class="fa-solid fa-circle-check text-brand ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></i>
+                                        </h3>
+                                        <p class="text-sm text-stone-600 leading-relaxed">${step.desc}</p>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+
+                const servicePreview = services.slice(0, 3).map(s => `
+                    <div class="flex items-start p-4 bg-white rounded-lg border border-stone-100 hover:border-brand/30 transition cursor-pointer group" onclick="router.navigate('services')">
+                        <div class="w-16 h-16 mr-4 flex-shrink-0 bg-stone-100 rounded-md overflow-hidden relative">
+                             <img src="${s.image}" class="w-full h-full object-cover">
+                             <!-- Mini Logo Overlay -->
+                             <div class="absolute bottom-1 right-1 bg-white/90 p-0.5 rounded shadow-sm backdrop-blur-sm">
+                                <img src="${LOGO_URL}" alt="Logo" class="w-3 h-3 object-contain">
+                             </div>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-900 group-hover:text-brand transition">${s.title}</h4>
+                            <p class="text-xs text-stone-500 mt-1 line-clamp-2">${s.desc}</p>
+                        </div>
+                    </div>
+                `).join('');
+
+                container.innerHTML = `
+                    <div class="fade-in">
+                        ${heroHtml}
+                        ${featuresHtml}
+                        ${processHtml}
+                        <div class="mb-12">
+                            <div class="flex justify-between items-end mb-6">
+                                <h2 class="text-2xl font-bold">Layanan Populer</h2>
+                                <button onclick="router.navigate('services')" class="text-brand text-sm font-semibold hover:underline">Lihat Semua</button>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                ${servicePreview}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            },
+
+            renderServices: function(container) {
+                let cardsHtml = services.map(s => `
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-stone-200 hover:shadow-lg transition flex flex-col group relative">
+                        <!-- Image Container -->
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="${s.image}" alt="${s.title}" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
+                            
+                            <!-- Service Category Icon Badge (Lucide is fine here) -->
+                            <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm p-2 rounded-lg shadow-sm z-10 text-stone-800">
+                                <i data-lucide="${s.icon}" class="w-6 h-6"></i>
+                            </div>
+
+                            <!-- Official Brand Logo -->
+                            <div class="absolute top-4 left-4 z-10">
+                                <div class="bg-white/95 backdrop-blur-sm px-2 py-1.5 rounded-lg shadow-sm flex items-center border border-stone-100">
+                                    <img src="${LOGO_URL}" alt="Arshiya Logo" class="w-5 h-5 object-contain mr-2">
+                                    <span class="text-[10px] font-bold text-stone-800 uppercase tracking-wider">Arshiya Official</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 flex flex-col h-full relative">
+                            <h3 class="text-xl font-bold mb-2 group-hover:text-brand transition">${s.title}</h3>
+                            <p class="text-stone-600 text-sm mb-4 flex-grow">${s.desc}</p>
+                            <div class="pt-4 border-t border-stone-100 mt-auto">
+                                <p class="text-brand font-semibold text-sm mb-3">${s.price || ' Survey Gratis'}</p>
+                                <button onclick="router.navigate('contact', '${s.id}')" class="w-full bg-stone-800 text-white py-2 rounded-lg hover:bg-stone-900 transition text-sm font-medium flex items-center justify-center">
+                                    <i data-lucide="shopping-bag" class="w-4 h-4 mr-2"></i>
+                                    Pesan Jasa Ini
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+
+                container.innerHTML = `
+                    <div class="fade-in">
+                        <div class="mb-10 text-center">
+                            <h2 class="text-3xl font-bold mb-4">Layanan Kami</h2>
+                            <p class="text-stone-600 max-w-2xl mx-auto">Kami menyediakan solusi lengkap untuk berbagai permasalahan teknis di rumah Anda. Semua dikerjakan oleh tenaga ahli berpengalaman.</p>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            ${cardsHtml}
+                        </div>
+                        <div class="mt-12 bg-brand/10 rounded-xl p-8 text-center border border-brand/20">
+                            <h3 class="text-xl font-bold mb-2 text-stone-900">Butuh Layanan Lain?</h3>
+                            <p class="text-stone-600 mb-6">Jika masalah Anda tidak terdaftar di atas, silakan hubungi kami untuk konsultasi gratis.</p>
+                            <button onclick="router.navigate('contact')" class="bg-white border border-brand/30 text-brand px-6 py-2 rounded-lg font-semibold hover:bg-brand hover:text-white transition">
+                                Hubungi via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                `;
+            },
+
+            renderPortfolio: function(container) {
+                const galleryHtml = portfolio.map(p => `
+                    <div class="break-inside-avoid mb-6 rounded-xl overflow-hidden group relative">
+                        <img src="${p.img}" alt="${p.title}" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                            <span class="text-brand/80 text-xs font-bold uppercase tracking-wider mb-1">${p.category}</span>
+                            <h3 class="text-white font-bold text-lg">${p.title}</h3>
+                        </div>
+                    </div>
+                `).join('');
+
+         container.innerHTML = `
+                    <div class="fade-in">
+                        <div class="mb-10 text-center">
+                            <h2 class="text-3xl font-bold mb-4">Hasil Kerja Kami</h2>
+                            <p class="text-stone-600 max-w-2xl mx-auto">Bukti nyata kualitas pengerjaan Arshiya Builders di berbagai proyek perumahan.</p>
+                        </div>
+                        
+                        <!-- Gallery Grid -->
+                        <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6 mb-16">
+                            ${galleryHtml}
+                        </div>
+
+                        <!-- Location Map Section in Portfolio -->
+                        <div class="bg-white rounded-2xl p-8 shadow-sm border border-stone-200">
+                            <div class="text-center mb-8">
+                                <div class="inline-block p-3 bg-brand/10 rounded-full mb-4">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-brand"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-2 text-stone-900">Lokasi Workshop Kami</h3>
+                                <p class="text-stone-600">Ingin berkonsultasi langsung? Kunjungi lokasi kami di alamat berikut.</p>
+                            </div>
+                            
+                            <div class="rounded-xl overflow-hidden shadow-lg border border-stone-200 h-96 w-full relative bg-stone-100">
+                                <iframe 
+                                    width="100%" 
+                                    height="100%" 
+                                    frameborder="0" 
+                                    scrolling="no" 
+                                    marginheight="0" 
+                                    marginwidth="0" 
+                                    src="https://www.google.com/maps?q=Jl.+Malaka+Jaya+Utama+A+No.41,+RT.1/RW.011,+Rorotan,+Cilincing,+Jakarta+Utara,+DKI+Jakarta+14140&output=embed"
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                            
+                            <div class="mt-8 flex flex-col md:flex-row justify-between items-center bg-stone-50 p-6 rounded-xl border border-stone-100">
+                                <div class="mb-4 md:mb-0 text-center md:text-left">
+                                    <h4 class="font-bold text-stone-900">Arshiya Builders Workshop</h4>
+                                    <p class="text-sm text-stone-600 mt-1">Jl. Malaka Jaya Utama A No.41, Rorotan, Cilincing, Jakarta Utara</p>
+                                </div>
+                                <a href="https://maps.google.com/?q=Jl.+Malaka+Jaya+Utama+A+No.41,+RT.1/RW.011,+Rorotan,+Cilincing,+Jakarta+Utara,+DKI+Jakarta+14140" target="_blank" class="bg-white border border-stone-300 hover:border-brand text-stone-700 hover:text-brand px-6 py-2.5 rounded-lg font-medium transition flex items-center shadow-sm">
+                                    <i data-lucide="navigation" class="w-4 h-4 mr-2"></i>
+                                    Buka Rute
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            },
+
+            renderContact: function(container, preselectedServiceId = '') {
+                const serviceName = preselectedServiceId ? 
+                    (services.find(s => s.id === preselectedServiceId)?.title || 'Layanan Umum') 
+                    : 'Konsultasi Umum';
+                
+                container.innerHTML = `
+                    <div class="fade-in max-w-5xl mx-auto">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white rounded-2xl shadow-lg overflow-hidden border border-stone-200">
+                            <div class="p-8 md:p-10 flex flex-col justify-center">
+                                <h2 class="text-2xl font-bold mb-4">Hubungi Kami</h2>
+                                <p class="text-stone-600 mb-8">Lengkapi formulir di bawah ini dan jelaskan perbaikan yang Anda butuhkan. Tim kami akan menghubungi Anda dalam waktu kurang dari 24 jam.</p>
+                                
+                                <form onsubmit="app.handleFormSubmit(event)" class="space-y-4">
+                                    <!-- INPUT NAMA LENGKAP -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Nama Lengkap</label>
+                                        <input type="text" name="name" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition">
+                                    </div>
+
+                                    <!-- INPUT NOMOR WHATSAPP -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Nomor WhatsApp</label>
+                                        <input type="tel" name="phone" required placeholder="Contoh: 081234567890" class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition">
+                                    </div>
+
+                                    <!-- INPUT EMAIL -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Alamat Email</label>
+                                        <input type="email" name="email" placeholder="Contoh: nama@email.com" class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition">
+                                    </div>
+
+                                    <!-- INPUT ALAMAT LENGKAP -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Alamat Lengkap Perbaikan</label>
+                                        <textarea name="address" rows="2" required placeholder="Jalan, Nomor Rumah, RT/RW, Kelurahan, Kecamatan..." class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition"></textarea>
+                                    </div>
+
+                                    <!-- INPUT JENIS LAYANAN -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Jenis Layanan</label>
+                                        <select name="service" class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition bg-white">
+                                            <option value="Konsultasi Umum" ${!preselectedServiceId ? 'selected' : ''}>Konsultasi Umum</option>
+                                            ${services.map(s => `<option value="${s.title}" ${s.id === preselectedServiceId ? 'selected' : ''}>${s.title}</option>`).join('')}
+                                        </select>
+                                    </div>
+
+                                    <!-- INPUT PESAN -->
+                                    <div>
+                                        <label class="block text-sm font-bold text-stone-700 mb-1">Pesan / Detail Masalah</label>
+                                        <textarea name="message" rows="4" placeholder="Jelaskan kebutuhan Anda..." class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-brand outline-none transition"></textarea>
+                                    </div>
+
+                                    <button type="submit" class="w-full bg-brand text-white font-bold py-3 rounded-lg hover:bg-brand/90 transition transform active:scale-95 flex items-center justify-center">
+                                        <i class="fa-brands fa-whatsapp mr-2 text-xl"></i>
+                                        Kirim Pesan via WhatsApp
+                                    </button>
+                                </form>
+                            </div>
+                            
+                                                        
+                            <!-- Contact Info & Map Column -->
+                            <div class="bg-stone-900 text-white flex flex-col relative overflow-hidden">
+                                <div class="absolute inset-0 opacity-10 pointer-events-none">
+                                    <img src="img/IMG-20251223-WA0060.jpg" class="w-full h-full object-cover grayscale">
+                                </div>
+
+                                <div class="relative z-10 p-8 md:p-10 flex-grow flex flex-col">
+                                    <h3 class="text-xl font-bold mb-6 text-brand">Informasi Kontak</h3>
+                                    
+                                    <div class="space-y-6 text-stone-300 mb-8">
+                                        <!-- ALAMAT (Updated Style) -->
+                                        <div class="flex items-start group">
+                                            <div class="card-icon-wrapper w-10 h-10 bg-white border border-brand/20 text-brand rounded-lg flex-shrink-0 mr-4 flex items-center justify-center shadow-sm group-hover:scale-110 transition duration-300">
+                                                <i class="fa-solid fa-location-dot text-lg"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-white mb-1">Alamat Workshop</p>
+                                                <p class="text-sm leading-relaxed">Jl. Malaka Jaya Utama A No.41, RT.1/RW.011, Rorotan, Cilincing, Jakarta Utara, DKI Jakarta 14140</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- TELEPON (Updated Style) -->
+                                        <div class="flex items-start group">
+                                            <div class="card-icon-wrapper w-10 h-10 bg-white border border-brand/20 text-brand rounded-lg flex-shrink-0 mr-4 flex items-center justify-center shadow-sm group-hover:scale-110 transition duration-300">
+                                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-white mb-1">Telepon / WhatsApp</p>
+                                                <p class="text-sm">+62 823-2198-7910</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- EMAIL (Updated Style) -->
+                                        <div class="flex items-start group">
+                                            <div class="card-icon-wrapper w-10 h-10 bg-white border border-brand/20 text-brand rounded-lg flex-shrink-0 mr-4 flex items-center justify-center shadow-sm group-hover:scale-110 transition duration-300">
+                                                <i class="fa-solid fa-envelope text-lg"></i>
+                                            </div>
+                                            <div>
+                                                <p class="font-semibold text-white mb-1">Email</p>
+                                                <p class="text-sm break-all">arsyakifahrobi@gmail.com</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- PERUBAHAN: Map sekarang menggunakan flex-grow agar mengisi ruang kosong -->
+                                    <div class="mt-8 flex-grow rounded-xl overflow-hidden shadow-lg border border-stone-700 w-full relative bg-stone-800 min-h-[300px]">
+                                        <iframe 
+                                            width="100%" 
+                                            height="100%" 
+                                            frameborder="0" 
+                                            scrolling="no" 
+                                            marginheight="0" 
+                                            marginwidth="0" 
+                                            src="https://www.google.com/maps?q=Jl.+Malaka+Jaya+Utama+A+No.41,+RT.1/RW.011,+Rorotan,+Cilincing,+Jakarta+Utara,+DKI+Jakarta+14140&output=embed"
+                                            style="filter: grayscale(0.5) contrast(1.2); position: absolute; top: 0; left: 0; bottom: 0; right: 0;">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            },
+            
+          // PERUBAHAN: Logika Javascript Baru
+            handleFormSubmit: function(e) {
+                e.preventDefault();
+                // 1. Ambil data dari form
+                const form = e.target;
+                const name = form.name.value;
+                const service = form.service.value;
+                const message = form.message.value;
+
+                // 2. Format pesan agar rapi
+                const waNumber = "6282321987910";
+                const text = `Halo Arshiya Builders, perkenalkan saya ${name}.\n\nSaya ingin menanyakan layanan: ${service}.\n\nKeterangan: ${message}`;
+                
+                // 3. Encode pesan agar aman untuk URL
+                const encodedText = encodeURIComponent(text);
+                
+                // 4. Buka WhatsApp
+                window.open(`https://wa.me/${waNumber}?text=${encodedText}`, '_blank');
+            }
+        };
+
+        // --- ROUTER & INIT ---
+        const router = {
+            navigate: function(route, param = null) {
+                const container = document.getElementById('app-container');
+                window.scrollTo(0, 0);
+                
+                switch(route) {
+                    case 'home':
+                        app.renderHome(container);
+                        break;
+                    case 'services':
+                        app.renderServices(container);
+                        break;
+                    case 'portfolio':
+                        app.renderPortfolio(container);
+                        break;
+                    case 'contact':
+                        app.renderContact(container, param);
+                        break;
+                    default:
+                        app.renderHome(container);
+                }
+                
+                initIcons();
+            }
+        };
+
+        const mobileMenu = {
+            toggle: function() {
+                const menu = document.getElementById('mobile-menu');
+                menu.classList.toggle('hidden');
+            },
+            close: function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            }
+        };
+
+        window.onload = function() {
+            router.navigate('home');
+            initIcons();
+        };
+
+    </script>
+</body>
+</html>
